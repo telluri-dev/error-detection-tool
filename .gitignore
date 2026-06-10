@@ -2,3 +2,7 @@ error_analytics.db
 test.log
 __pycache__/
 *.pyc
+error_analytics.db
+test.log
+__pycache__/
+*.pyc
